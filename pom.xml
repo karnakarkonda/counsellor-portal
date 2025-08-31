@@ -9,9 +9,15 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.example</groupId>
+<<<<<<< HEAD
 	<artifactId>DatabaseWithCloudApplication</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>DatabaseWithCloudApplication</name>
+=======
+	<artifactId>Counsellors-Portal-Mini-project_1</artifactId>
+	<version>0.0.1-SNAPSHOT</version>
+	<name>Counsellors-Portal-Mini-project_1</name>
+>>>>>>> fa1768099e1b812585607980d06058b36eed1995
 	<description>Demo project for Spring Boot</description>
 	<url/>
 	<licenses>
